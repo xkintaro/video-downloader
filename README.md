@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="frontend/public/profile.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -56,7 +56,21 @@ The backend downloads the best video and audio streams separately and merges the
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`React` · `Vite` · `Tailwind CSS` · `shadcn/ui` · `Base UI` · `Lucide React` · `Node.js` · `Express` · `yt-dlp` · `FFmpeg`
+### Frontend
+
+- `React`: user interface
+- `Vite`: development server and build
+- `Tailwind CSS`: styling
+- `shadcn/ui`: ready-made interface components
+- `Base UI`: accessible unstyled components
+- `Lucide React`: icons
+
+### Backend
+
+- `Node.js`: server runtime
+- `Express`: API server
+- `yt-dlp`: video downloading
+- `FFmpeg`: merging video and audio into MP4
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -128,7 +142,7 @@ If you change the backend port, update `VITE_FRONTEND_API_URL` in `frontend/.env
 
 ## <a id="gallery"></a> 🖼️ Gallery
 
-<img src="frontend/public/banner.jpg" />
+<img src="readme-assets/gallery/01.jpg" />
 
 ## <a id="license"></a> 📄 License
 
@@ -137,5 +151,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>

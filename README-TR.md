@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="frontend/public/profile.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -56,7 +56,21 @@ Backend, en iyi görüntü ve ses akışlarını ayrı ayrı indirip FFmpeg ile 
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`React` · `Vite` · `Tailwind CSS` · `shadcn/ui` · `Base UI` · `Lucide React` · `Node.js` · `Express` · `yt-dlp` · `FFmpeg`
+### Frontend
+
+- `React`: kullanıcı arayüzü
+- `Vite`: geliştirme sunucusu ve derleme
+- `Tailwind CSS`: stil
+- `shadcn/ui`: hazır arayüz bileşenleri
+- `Base UI`: erişilebilir stilsiz bileşenler
+- `Lucide React`: simgeler
+
+### Backend
+
+- `Node.js`: sunucu ortamı
+- `Express`: API sunucusu
+- `yt-dlp`: video indirme
+- `FFmpeg`: video ve sesi MP4'te birleştirme
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -128,7 +142,7 @@ Backend portunu değiştirirseniz `frontend/.env` dosyasındaki `VITE_FRONTEND_A
 
 ## <a id="gallery"></a> 🖼️ Galeri
 
-<img src="frontend/public/banner.jpg" />
+<img src="readme-assets/gallery/01.jpg" />
 
 ## <a id="license"></a> 📄 Lisans
 
@@ -137,5 +151,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
